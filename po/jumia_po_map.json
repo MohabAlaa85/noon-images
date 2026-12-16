@@ -29243,5 +29243,239 @@
    ]
   ],
   "src": "packs"
+ },
+ "MCK-J-EARSEALS-1P": {
+  "items": [
+   [
+    "MACKS EAR SELS 1P",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "MCK-J-EARPLUGS-WATERPROOF-2P": {
+  "items": [
+   [
+    "MACKS EARPLUGS 2 PAIR WATER PROOF",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "MCK-J-EARPLUGS-VALUE-6P": {
+  "items": [
+   [
+    "MACKS EARPLUGS 6 PAIR VALUE PACK",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "MCK-J-EARPLUGS-KIDS-6P": {
+  "items": [
+   [
+    "MACKS SOFT MOLDABLE EARPLUGS KIDS 6P",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "SAN-J-BABY-ZINC-NAPPY-100": {
+  "items": [
+   [
+    "SANOSAN BABY 100ML ZINC+ NAPPY RASH CREAM",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "SAN-J-BABY-SHEA-WASH-200": {
+  "items": [
+   [
+    "SANOSAN BABY SHEA 200ML HAIR &BODY WASH",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "SAN-J-BABY-SHEA-LOTION-200": {
+  "items": [
+   [
+    "SANOSAN BABY SHEA 200ML LOTION",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "SAN-J-BABY-SHEA-FACE-CREAM-50": {
+  "items": [
+   [
+    "SANOSAN BABY SHEA 50ML FACE CREAM",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "SAN-J-BABY-CARE-CREAM-100": {
+  "items": [
+   [
+    "SANOSAN CARE CREAM 100ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "SAN-J-MAMA-NIPPLE-SALVE-20": {
+  "items": [
+   [
+    "SANOSAN NIPPLE SALVE 20L CREAM FOR MAMA",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "SAN-J-MAMA-STRETCH-CREAM-175": {
+  "items": [
+   [
+    "SANOSAN STRACH MARK CREAM 175 ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "GIL-J-FOAM-ORIGINAL-400": {
+  "items": [
+   [
+    "GILLETTE 400ML SHAVE FOAM ORIGINAL",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "GIL-J-FOAM-SENSITIVE-400": {
+  "items": [
+   [
+    "GILLETTE 400ML SHAVE FOAM SENSITIVE",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "NIV-J-AFTERSHAVE-BALM-SENSITIVE-100": {
+  "items": [
+   [
+    "NIVEA AFTER SHAVE BALM SENSITIVE 100ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "NIV-J-AFTERSHAVE-LOTION-FRESHKICK-100": {
+  "items": [
+   [
+    "NIVEA AFTER SHAVE LOTION FRESH KICK 100ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "VAS-J-ROLL-DERMACARE-50": {
+  "items": [
+   [
+    "VASELINE ROLL-ON 50ML DERMA CARE مشروم",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "VAS-J-ROLL-HYDRA-50": {
+  "items": [
+   [
+    "VASELINE ROLL-ON 50ML HIDRE مشروم",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "PLM-J-SH-FRESH-ORANGE-380": {
+  "items": [
+   [
+    "PALMOLIVE SHAMPO FRESH ENERGY ORANGE 380ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "PLM-J-SH-GREENTEA-380": {
+  "items": [
+   [
+    "PALMOLIVE SHAMPOO GREEN TEA 380ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "PLM-J-SH-HEALTHSHINE-380": {
+  "items": [
+   [
+    "PALMOLIVE SHAMPOO HEALTH & SHINE 380ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "PLM-J-SH-MEN-ANTIDANDRUFF-380": {
+  "items": [
+   [
+    "PALMOLIVE SHAMPOO MEN ANTI DANDRUF 380ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "PLM-J-SH-PUREFRESH-380": {
+  "items": [
+   [
+    "PALMOLIVE SHAMPOO PURE & FRESH 380ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "PLM-J-SH-REPAIR-380": {
+  "items": [
+   [
+    "PALMOLIVE SHAMPOO REPAIR 380ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "PLM-J-SH-VOLUME-COCONUT-380": {
+  "items": [
+   [
+    "PALMOLIVE SHAMPOO VOLUME COCONUT 380ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "87281": {
+  "items": [
+   [
+    "ENLIVEN MEN 250ML HAIR GEL ULTIMATE 5",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "815401010653": {
+  "items": [
+   [
+    "GK GLOBAL KERATIN SERUM 50ML",
+    1
+   ]
+  ],
+  "src": "mapped"
  }
 }
