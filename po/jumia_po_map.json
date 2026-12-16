@@ -16208,82 +16208,10 @@
   ],
   "src": "mapped"
  },
- "2456": {
-  "items": [
-   [
-    "NIVEA ROLL-ON BLACK PEARL BEAUTY 50ML",
-    1
-   ]
-  ],
-  "src": "mapped"
- },
- "91011": {
-  "items": [
-   [
-    "NIVEA ROLL-ON BLACK PEARL BEAUTY 50ML",
-    1
-   ]
-  ],
-  "src": "mapped"
- },
- "3456": {
-  "items": [
-   [
-    "NIVEA ROLL-ON MEN FRESH ACTIVE 50ML",
-    1
-   ]
-  ],
-  "src": "mapped"
- },
- "5656": {
-  "items": [
-   [
-    "NIVEA ROLL-ON MEN DEEP ESPRESSO 50ML",
-    1
-   ]
-  ],
-  "src": "mapped"
- },
- "1023": {
-  "items": [
-   [
-    "NIVEA ROLL-ON MEN COOL KICK 50ML",
-    1
-   ]
-  ],
-  "src": "mapped"
- },
- "9765": {
-  "items": [
-   [
-    "NIVEA ROLL-ON WOM FRESH NATURAL 50ML",
-    1
-   ]
-  ],
-  "src": "mapped"
- },
  "4576": {
   "items": [
    [
     "NIVEA ROLL-ON 15% MEN DEEP DARK WOOD 50ML خصم",
-    1
-   ]
-  ],
-  "src": "mapped"
- },
- "3454": {
-  "items": [
-   [
-    "NIVEA ROLL-ON WOM BLACK WHITE CLEAR 50ML",
-    1
-   ]
-  ],
-  "src": "mapped"
- },
- "6487": {
-  "items": [
-   [
-    "NIVEA ROLL-ON WOM BLACK WHITE CLEAR 50ML",
     1
    ]
   ],
@@ -21104,15 +21032,6 @@
   ],
   "src": "mapped"
  },
- "2456-X2": {
-  "items": [
-   [
-    "NIVEA ROLL-ON BLACK PEARL BEAUTY 50ML",
-    2
-   ]
-  ],
-  "src": "mapped"
- },
  "4176-X2": {
   "items": [
    [
@@ -21126,15 +21045,6 @@
   "items": [
    [
     "CREST 100ML ANTI-CAVITY معجون اسنان احمر",
-    2
-   ]
-  ],
-  "src": "mapped"
- },
- "9765-X2": {
-  "items": [
-   [
-    "NIVEA ROLL-ON WOM FRESH NATURAL 50ML",
     2
    ]
   ],
@@ -29473,6 +29383,42 @@
   "items": [
    [
     "GK GLOBAL KERATIN SERUM 50ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "NIV-J-ROLL-BLACKPEARL-50": {
+  "items": [
+   [
+    "NIVEA ROLL-ON BLACK PEARL BEAUTY 50ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "NIV-J-ROLL-FRESHNATURAL-50": {
+  "items": [
+   [
+    "NIVEA ROLL-ON WOM FRESH NATURAL 50ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "NIV-J-ROLL-MENESPRESSO-50": {
+  "items": [
+   [
+    "NIVEA ROLL-ON MEN DEEP ESPRESSO 50ML",
+    1
+   ]
+  ],
+  "src": "mapped"
+ },
+ "NIV-J-ROLL-BWCLEAR-50": {
+  "items": [
+   [
+    "NIVEA ROLL-ON WOM BLACK WHITE CLEAR 50ML",
     1
    ]
   ],
