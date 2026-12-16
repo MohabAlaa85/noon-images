@@ -29423,5 +29423,45 @@
    ]
   ],
   "src": "mapped"
+ },
+ "DOV-J-SPRAY-APPLE-250-X2": {
+  "items": [
+   [
+    "DOVE SPRAY 250ML APPLE",
+    2
+   ]
+  ],
+  "src": "packs"
+ },
+ "DOV-J-SPRAY-INVISIBLE-75-X2": {
+  "items": [
+   [
+    "DOVE 75ML SPRAY DEODRANT INVISIBLE",
+    2
+   ]
+  ],
+  "src": "packs"
+ },
+ "DOV-J-SPRAY-EVENTONE-75-X2": {
+  "items": [
+   [
+    "DOVE 75ML SPRAY DEODRANT EVEN TON",
+    2
+   ]
+  ],
+  "src": "packs"
+ },
+ "DOV-J-SPRAY-PEAR-APPLE-250-MIX2": {
+  "items": [
+   [
+    "DOVE SPRAY 250ML PEAR كمثري",
+    1
+   ],
+   [
+    "DOVE SPRAY 250ML APPLE",
+    1
+   ]
+  ],
+  "src": "packs"
  }
 }
