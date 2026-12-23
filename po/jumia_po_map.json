@@ -13544,15 +13544,6 @@
 ],
 "src": "mapped"
 },
-"0002": {
-"items": [
-[
-"DUREX 3P CONDOMS PLEASURE ME",
-1
-]
-],
-"src": "mapped"
-},
 "1779": {
 "items": [
 [
@@ -13637,11 +13628,11 @@
 "7111": {
 "items": [
 [
-"DUREX 3P CONDOMS EXTRA THIN",
+"DUREX 10P CONDOMS EXTRA THIN",
 1
 ]
 ],
-"src": "mapped"
+"src": "fixed 23.12: Jumia title says 10/12 pieces"
 },
 "36449": {
 "items": [
@@ -13664,47 +13655,47 @@
 "6455": {
 "items": [
 [
-"DUREX 3P CONDOM WILD STRAWBERRY",
+"DUREX 10P CONDOM WILD STRAWBERRY",
 1
 ]
 ],
-"src": "mapped"
+"src": "fixed 23.12: Jumia title says 10/12 pieces"
 },
 "9288": {
 "items": [
 [
-"DUREX 3P CONDOM BUBBLE GUM",
+"DUREX 10P CONDOM BUBBLE GUM",
 1
 ]
 ],
-"src": "mapped"
+"src": "fixed 23.12: Jumia title says 10/12 pieces"
 },
 "0221": {
 "items": [
 [
-"DUREX 3P CONDOM EXTRA CHOCLATE",
+"DUREX 12P CONDOM EXTRA CHOCOLATE",
 1
 ]
 ],
-"src": "mapped"
+"src": "fixed 23.12: Jumia title says 10/12 pieces"
 },
 "8778": {
 "items": [
 [
-"DUREX 3P CONDOMS THIN FEEL",
+"DUREX 10P CONDOMS AIR",
 1
 ]
 ],
-"src": "mapped"
+"src": "fixed 23.12: Jumia title says 10/12 pieces"
 },
 "1777": {
 "items": [
 [
-"DUREX 3P CONDOM EXTRA CHOCLATE",
+"DUREX 10P CONDOM EXTRA CHOCLATE",
 1
 ]
 ],
-"src": "mapped"
+"src": "fixed 23.12: Jumia title says 10/12 pieces"
 },
 "3387": {
 "items": [
@@ -17183,11 +17174,11 @@
 "01906": {
 "items": [
 [
-"DUREX 12P CONDOM BUBBLE GUM",
+"DUREX 10P CONDOM BUBBLE GUM",
 1
 ]
 ],
-"src": "mapped"
+"src": "fixed 23.12: Jumia title says 10 condoms"
 },
 "10578": {
 "items": [
@@ -18220,36 +18211,52 @@
 [
 "PALMOLIVE BAR 90G ALOE&OLIVE OIL",
 4
+],
+[
+"PALMOLIVE BAR 90G SOFTNESS ORCHID EXTRACT",
+4
 ]
 ],
-"src": "mapped"
+"src": "fixed 23.12 from the Jumia title"
 },
 "PAL-J-SOAP-ALOE-CITRUS-8X90": {
 "items": [
 [
 "PALMOLIVE BAR 90G ALOE&OLIVE OIL",
 4
+],
+[
+"PALMOLIVE BAR 90G CITRUS EXTRACT &CREAM",
+4
 ]
 ],
-"src": "mapped"
+"src": "fixed 23.12 from the Jumia title"
 },
 "PAL-J-SOAP-ORCHID-HERBAL-8X90": {
 "items": [
 [
 "PALMOLIVE BAR 90G SOFTNESS ORCHID EXTRACT",
 4
+],
+[
+"PALMOLIVE BAR 90G HERBAL EXTRACTS",
+4
 ]
 ],
-"src": "mapped"
+"src": "fixed 23.12 from the Jumia title"
 },
 "PAL-J-SOAP-CITRUS-HERBAL-8X90": {
 "items": [
 [
 "PALMOLIVE BAR 90G CITRUS EXTRACT &CREAM",
 4
+],
+[
+"PALMOLIVE BAR 90G HERBAL EXTRACTS",
+4
 ]
 ],
-"src": "mapped"
+"src": "fixed 23.12 from the Jumia title"
 },
 "COL-J-MF-CLEANMINT-100": {
 "items": [
