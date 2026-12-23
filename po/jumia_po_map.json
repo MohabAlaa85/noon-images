@@ -35847,5 +35847,77 @@
 ]
 ],
 "src": "batch76"
+},
+"BAT-SENSITIVE-200": {
+"items": [
+[
+"BATISTE 200ML DRY SHAMPOO SENSITIVE",
+1
+]
+],
+"src": "batch77"
+},
+"28907": {
+"items": [
+[
+"BATISTE 200ML DRY SHAMPOO ORIGINAL",
+1
+]
+],
+"src": "batch77"
+},
+"AH-TP-ADVANCEWHITE-170": {
+"items": [
+[
+"ARM&HAMMER ADVANCE WHITE PRO 170ML معجون اسنان",
+1
+]
+],
+"src": "batch77"
+},
+"AH-TP-FRESHBREATH-170": {
+"items": [
+[
+"ARM&HAMMER FRESH BREATH 170ML معجون اسنان",
+1
+]
+],
+"src": "batch77"
+},
+"DUR-BUBBLEGUM-10": {
+"items": [
+[
+"DUREX 10P CONDOM BUBBLE GUM",
+1
+]
+],
+"src": "batch77"
+},
+"DUR-CHOCOLATE-10": {
+"items": [
+[
+"DUREX 10P CONDOM EXTRA CHOCLATE",
+1
+]
+],
+"src": "batch77"
+},
+"DUR-STRAWBERRY-10": {
+"items": [
+[
+"DUREX 10P CONDOM WILD STRAWBERRY",
+1
+]
+],
+"src": "batch77"
+},
+"PNT-SH-PURIFY-ALGAE-530": {
+"items": [
+[
+"PANTENE 530ML PURIFY ALGAE SCALP SHAMPOO",
+1
+]
+],
+"src": "batch77"
 }
 }
