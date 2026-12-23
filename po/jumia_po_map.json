@@ -35442,5 +35442,410 @@
 ]
 ],
 "src": "batch75"
+},
+"LVS-HAIR-SERUM-80": {
+"items": [
+[
+"LEAVES HAIR SERUM 80ML 343",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-HAIR-SERUM-PINKY-80": {
+"items": [
+[
+"LEAVES HAIR SERUM PINKY 80ML",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-HAIR-SPRAY-100": {
+"items": [
+[
+"LEAVES HAIR SPRAY 100ML",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-LEAVEIN-PINKY-200": {
+"items": [
+[
+"LEAVES LEAVE IN CONDITIONER PINKY 200ML",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-HAIR-CREAM-200": {
+"items": [
+[
+"LEAVES NOURISHING HAIR CREAM 200ML",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-HAIR-CREAM-PINKY-200": {
+"items": [
+[
+"LEAVES NOURISHING HAIR CREAM PINKY 200ML",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-HAIR-MASK-200": {
+"items": [
+[
+"LEAVES REPAIRING HAIR MASK 200ML",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-HAIR-MASK-PINKY-200": {
+"items": [
+[
+"LEAVES REPAIRING HAIR MASK PINKY 200ML",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-BODY-MILK-300": {
+"items": [
+[
+"LEAVES HYDRATING BODY MILK 300ML",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-BODY-MILK-COTTON-300": {
+"items": [
+[
+"LEAVES HYDRATING BODY MILK COTTON TOUCH 300ML",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-BODY-WASH-300": {
+"items": [
+[
+"LEAVES HYDRATING BODY WASH 300ML 381",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-CREAMY-GEL-75": {
+"items": [
+[
+"LEAVES HYDRATING CREAMY GEL 75ML",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-LIPBALM-BIRTHDAY-10": {
+"items": [
+[
+"LEAVES LIP BALM BIRTHDAY 10ML 822",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-LIPBALM-CARAMEL-10": {
+"items": [
+[
+"LEAVES LIP BALM CARAMEL 10ML 853",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-LIPBALM-COTTONCANDY-10": {
+"items": [
+[
+"LEAVES LIP BALM COTTON CANDY 10ML 815",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-LIPBALM-DUBAICHOC-10": {
+"items": [
+[
+"LEAVES LIP BALM DUBAI CHOCOLATE 10ML 860",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-LIPBALM-MIXBERRIES-10": {
+"items": [
+[
+"LEAVES LIP BALM MIX BERRIES 10ML 839",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-LIPBALM-STRAWBERRY-10": {
+"items": [
+[
+"LEAVES LIP BALM STRAWBERRY 10ML 846",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-LIPBALM-WATERMELON-10": {
+"items": [
+[
+"LEAVES LIP BALM WATERMELON 10ML 884",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-NAILS-SERUM-5": {
+"items": [
+[
+"LEAVES NALIS SERUM 5ML 341",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-NIACINAMIDE-SERUM-30": {
+"items": [
+[
+"LEAVES NIACINAMIDE SERUM 30ML",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-RETINOL-SERUM-30": {
+"items": [
+[
+"LEAVES RETINOL SERUM 30ML",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-VITAMINC-SERUM-30": {
+"items": [
+[
+"LEAVES VITAMIN C SERUM 30ML",
+1
+]
+],
+"src": "batch76"
+},
+"LVS-MICELLAR-WATER-200": {
+"items": [
+[
+"LEAVES WHITENING MICELLAR WATER 200ML",
+1
+]
+],
+"src": "batch76"
+},
+"NNT-WASH-MOISTURIZING-200": {
+"items": [
+[
+"NINETIMES FACIAL WASH MOISTURIZING 200ML",
+1
+]
+],
+"src": "batch76"
+},
+"NNT-WASH-NIACINAMIDE-200": {
+"items": [
+[
+"NINETIMES FACIAL WASH NIACINAMIDE 200ML",
+1
+]
+],
+"src": "batch76"
+},
+"NNT-WASH-RETINOL-200": {
+"items": [
+[
+"NINETIMES FACIAL WASH RETINOL 200ML",
+1
+]
+],
+"src": "batch76"
+},
+"NNT-WASH-VITAMINC-200": {
+"items": [
+[
+"NINETIMES FACIAL WASH VITAMIN C 200ML",
+1
+]
+],
+"src": "batch76"
+},
+"NNT-SERUM-HYALURONIC-30": {
+"items": [
+[
+"NINETIMES SERUM HYALURONIC ACID 30ML",
+1
+]
+],
+"src": "batch76"
+},
+"NNT-SERUM-NIACINAMIDE-30": {
+"items": [
+[
+"NINETIMES SERUM NIACINAMIDE 30ML",
+1
+]
+],
+"src": "batch76"
+},
+"NNT-SERUM-RETINOL-30": {
+"items": [
+[
+"NINETIMES SERUM RETINOL 30ML",
+1
+]
+],
+"src": "batch76"
+},
+"NNT-SERUM-VITAMINC-30": {
+"items": [
+[
+"NINETIMES SERUM VITAMIN C 30ML",
+1
+]
+],
+"src": "batch76"
+},
+"PAL-COCOA-BODY-OIL-250": {
+"items": [
+[
+"PALMER`S 250ML BODY OIL COCOA BUTTER",
+1
+]
+],
+"src": "batch76"
+},
+"PAL-COCOA-NURSING-CREAM-30": {
+"items": [
+[
+"PALMER`S 30G COCOA BUTTER NURSING CREAM",
+1
+]
+],
+"src": "batch76"
+},
+"ORB-TP-COMPLETE-MINT-100": {
+"items": [
+[
+"ORAL-B S COMPLETE MINT FRESH 100ML معجون",
+1
+]
+],
+"src": "batch76"
+},
+"GIL-FOAM-LEMON-200": {
+"items": [
+[
+"GILLETTE 200ML SHAVE FOAM LEMON",
+1
+]
+],
+"src": "batch76"
+},
+"BAT-DARK-HAIR-200": {
+"items": [
+[
+"BATISTE 200ML DRY SHAMPOO DARK HAIR",
+1
+]
+],
+"src": "batch76"
+},
+"DUR-FETHERLITE-ULTRA-10": {
+"items": [
+[
+"DUREX 10P CONDOMS FETHERLITE ULTRA",
+1
+]
+],
+"src": "batch76"
+},
+"OSP-STICK-DEEPSEA-50": {
+"items": [
+[
+"OLD SPICE STICK 50G DEEP SEA",
+1
+]
+],
+"src": "batch76"
+},
+"PNT-SH-CLEANSE-WHITE-530": {
+"items": [
+[
+"PANTENE 530ML CLEANSE WHITE SCALP SHAMPOO",
+1
+]
+],
+"src": "batch76"
+},
+"PNT-COND-CLEANSE-WHITE-530": {
+"items": [
+[
+"PANTENE 530ML CLEANSE WHITE CONDITIONER",
+1
+]
+],
+"src": "batch76"
+},
+"PNT-SH-MOISTURIZE-SCALP-530": {
+"items": [
+[
+"PANTENE 530ML MOISTURIZE SCALP SHAMPOO",
+1
+]
+],
+"src": "batch76"
+},
+"PNT-COND-MOISTURIZE-LIGHT-530": {
+"items": [
+[
+"PANTENE 530ML MOISTURIZE LIGHT CONDITIONER",
+1
+]
+],
+"src": "batch76"
+},
+"PNT-COND-PURIFY-ALGAE-530": {
+"items": [
+[
+"PANTENE 530ML PURIFY ALGAE LIGHT CONDITIONER",
+1
+]
+],
+"src": "batch76"
+},
+"PNT-COND-HYDRATE-ROSEWATER-530": {
+"items": [
+[
+"PANTENE 530ML HYDRATE ROSE WATER CONDITIONER",
+1
+]
+],
+"src": "batch76"
 }
 }
