@@ -36171,5 +36171,23 @@
 ]
 ],
 "src": "mapped"
+},
+"BOD-SPRAY-BLUESURF-236": {
+"items": [
+[
+"BOD BODY SPLASH BLUE SURF 236ML",
+1
+]
+],
+"src": "mapped"
+},
+"BOD-SPRAY-FRESHGUY-236": {
+"items": [
+[
+"BOD BODY SPLASH FRESH GUY 236ML",
+1
+]
+],
+"src": "mapped"
 }
 }
